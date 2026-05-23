@@ -1,0 +1,58 @@
+{
+  "campaign": "scalers+ Claude Code 2.0 launch",
+  "generated_at": "2026-05-23",
+  "format": "1080x1350 (4:5 vertical)",
+  "tool": "Higgsfield MCP generate_image",
+  "model_requested": "nano_banana_pro",
+  "model_used": "nano_banana_2",
+  "resolution": "2k",
+  "credits_spent_total": 8,
+  "creatives": [
+    {
+      "variant": 1,
+      "angle": "hook_completo",
+      "file": "v1_hook.png",
+      "job_id": "1c215ccd-acf5-464c-85be-390dc5b00b20",
+      "raw_url": "https://d8j0ntlcm91z4.cloudfront.net/user_2xm9YLNSUq6JmHlv1a6e9eb1uAe/hf_20260523_104920_1c215ccd-acf5-464c-85be-390dc5b00b20.png",
+      "width": 1856,
+      "height": 2304,
+      "summary": "Spokesperson + full info stack (replica del reference). CTA: CLICCA SU JOIN"
+    },
+    {
+      "variant": 2,
+      "angle": "social_proof",
+      "file": "v2_social.png",
+      "job_id": "09bd4fcc-cdcd-44c5-8123-4ecf5b706479",
+      "raw_url": "https://d8j0ntlcm91z4.cloudfront.net/user_2xm9YLNSUq6JmHlv1a6e9eb1uAe/hf_20260523_104955_09bd4fcc-cdcd-44c5-8123-4ecf5b706479.png",
+      "width": 928,
+      "height": 1152,
+      "summary": "+100 freelancer & agenzie già formate, grid avatar. CTA: ENTRA IN SCALERS+"
+    },
+    {
+      "variant": 3,
+      "angle": "authority_tech",
+      "file": "v3_authority.png",
+      "job_id": "1d68fd76-ab0c-4998-a391-718ba57bf4fd",
+      "raw_url": "https://d8j0ntlcm91z4.cloudfront.net/user_2xm9YLNSUq6JmHlv1a6e9eb1uAe/hf_20260523_105006_1d68fd76-ab0c-4998-a391-718ba57bf4fd.png",
+      "width": 1856,
+      "height": 2304,
+      "summary": "Terminale 'DA PROMPT A CAMPAGNA IN UN SOLO COMANDO'. CTA: SCOPRI IL FRAMEWORK"
+    },
+    {
+      "variant": 4,
+      "angle": "urgency",
+      "file": "v4_urgency.png",
+      "job_id": "de6e9104-0e8f-4c09-98e4-f55781bd479b",
+      "raw_url": "https://d8j0ntlcm91z4.cloudfront.net/user_2xm9YLNSUq6JmHlv1a6e9eb1uAe/hf_20260523_105014_de6e9104-0e8f-4c09-98e4-f55781bd479b.png",
+      "width": 1856,
+      "height": 2304,
+      "summary": "Calendario 31 MAGGIO, aumento pricing. CTA: BLOCCA IL PREZZO ORA"
+    }
+  ],
+  "palette": {
+    "primary_purple": "#7C3AED",
+    "accent_orange": "#FB923C",
+    "highlight_yellow": "#FACC15",
+    "surface_black": "#000000"
+  }
+}
