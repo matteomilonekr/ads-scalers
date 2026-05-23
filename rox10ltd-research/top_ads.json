@@ -1,0 +1,75 @@
+{
+  "fetched_at": "2026-05-23",
+  "account_id": "348082034414293",
+  "account_name": "ROIX10 LTD",
+  "campaign_cluster": "Iscrizioni Gruppo",
+  "campaign_ids_queried": [
+    "120239298565690280",
+    "120239284344410280",
+    "120241709835800280"
+  ],
+  "kpi_notes": "Complete Registration non è esposta come metrica filtrabile a livello ad. A livello campagna le 3 campagne hanno totalizzato ~152 Complete Registrations. Per ranking ad-level uso CTR + impression + clicks + purchases come proxy del segnale.",
+  "top_ads_for_replication": [
+    {
+      "rank": 1,
+      "id": "120239461506950280",
+      "name": "statica_infografica_gads_skool_free",
+      "creative_id": "4488583368093183",
+      "ctr": 7.90,
+      "impressions": 15449,
+      "link_clicks": 400,
+      "amount_spent_eur": 148.70,
+      "purchases": 1,
+      "cpm_eur": 9.63,
+      "reach": 8677,
+      "why": "Massimo volume + CTR top tier (7,9%). Concept: infografica statica per Skool free."
+    },
+    {
+      "rank": 2,
+      "id": "120239427645840280",
+      "name": "statica_infografica_gads",
+      "creative_id": "1087110177808939",
+      "ctr": 9.16,
+      "impressions": 4781,
+      "link_clicks": 130,
+      "amount_spent_eur": 47.41,
+      "purchases": 1,
+      "cpm_eur": 9.92,
+      "reach": 3342,
+      "why": "CTR più alto in assoluto (9,16%). Concept: infografica statica gads-themed."
+    },
+    {
+      "rank": 3,
+      "id": "120239919214540280",
+      "name": "ugly_ad_2_variante_b_multicreative_skool_paid",
+      "creative_id": "1599381667956943",
+      "ctr": 3.69,
+      "impressions": 2790,
+      "link_clicks": 59,
+      "amount_spent_eur": 65.58,
+      "purchases": 4,
+      "cpa_eur": 16.395,
+      "reach": 1637,
+      "why": "Miglior CPA proxy (€16,4/purchase). Concept: ugly ad — testo-heavy, low-fi, alta conversione."
+    },
+    {
+      "rank": 4,
+      "id": "120241431134810280",
+      "name": "creative_meta_ads",
+      "creative_id": "1005506628712239",
+      "ctr": 3.31,
+      "impressions": 9171,
+      "link_clicks": 215,
+      "amount_spent_eur": 104.74,
+      "purchases": 2,
+      "reach": 6581,
+      "why": "2° per volume. Concept: meta-ads-themed."
+    }
+  ],
+  "creative_patterns_observed": [
+    "Top format: STATICA (infografica) — 2 dei top 4",
+    "Top format secondario: UGLY AD (testo-heavy, low-production) — best CPA",
+    "Naming suggerisce angle: 'skool_free' (lead magnet), 'gads' (Google Ads come hook?), 'meta_ads' (Meta Ads come hook?)",
+    "Tema ricorrente nel nome: 'last_day' (urgency), 'multicreative'"
+  ]
+}
